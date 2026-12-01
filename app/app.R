@@ -1,7 +1,5 @@
-# app.R
-# A base dashboard to edit for your final project. See "Using the Dashboard Template."
-# Based on "Hello Shiny!" https://shiny.posit.co/r/gallery/start-simple/faithful/
 
+#Import Shiny and Tidyverse
 library(shiny)
 library(tidyverse)
 
@@ -46,13 +44,11 @@ server <- function(input, output) {
     ggplot(school_data, aes(x = budget_per_pupil, y = .data[[input$Scores]])) +
       geom_point() +
       geom_smooth(method = "lm", se = FALSE) +
-      coord_cartesian(xlim = c(10000, 40000)) +
       labs(
         subtitle = "One Dot is one NJ Highschool",
         x = "Budget per Student in 2025 (Dollars)",
         y = "Mean Test Score in 2025", 
-        caption = "Sources: nj.gov Department of Education https://www.nj.gov/education/budget/ufb/2526/ for budget \n 
-    per student and https://www.nj.gov/education/assessment/results/reports/2425/index.shtml for test scores"
+        caption = "Sources: nj.gov Department of Education for 2025 budget per student and for 2025 test scores"
       ) +
       theme_minimal()
   })
@@ -62,13 +58,11 @@ server <- function(input, output) {
     ggplot(school_data, aes(x = students_per_teacher, y = .data[[input$Scores]])) +
       geom_point() +
       geom_smooth(method = "lm", se = FALSE) +
-      coord_cartesian(xlim = c(0, 50)) +
       labs(
         subtitle = "One Dot is one NJ Highschool",
         x = "Number of Students for each Teacher",
         y = "Mean Test Score in 2025", 
-        caption = "Sources: nj.gov Department of Education https://www.nj.gov/education/spr/download/ for student to teacher ratio \n
-        and https://www.nj.gov/education/assessment/results/reports/2425/index.shtml for test scores"
+        caption = "Sources: nj.gov Department of Education for 2025 student to teacher ratio and for test scores"
       ) +
       theme_minimal()
   })

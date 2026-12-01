@@ -9,12 +9,10 @@ district_code,school_code,school_name.x,Math,English,Science,All (Adjusted to be
 1960,50,Hammonton High School,NA,750,162,-0.2265883044515698,18560,14
 2910,50,Mainland Regional High School,NA,741,171,-0.2720555006160655,24381,12
 4180,50,Pleasantville High School,NA,705,133,-3.161403979948968,26098,13
-285,50,Behavioral Continuum,NA,NA,NA,0,103100,5
 290,20,Bergen County Academies,812,811,269,7.433868614489408,28583,12
 290,30,Bergen County Technical High School - Paramus,NA,698,141,-3.160179791302023,28583,6
 290,70,Bergen County Technical High School - Teterboro,801,798,242,5.525794757958347,28583,10
 290,300,Applied Technology High School,NA,788,209,3.0753271941083034,28583,17
-290,301,Bergen County Institute For Science And Technology,NA,786,228,3.687211951244816,28583,95
 300,20,Bergenfield High School,772,753,177,0.2749178968400016,21756,12
 440,20,Bogota Jr./Sr. High School,NA,763,161,0.2781372957513374,23758,12
 745,50,Henry P. Becton Regional High School,NA,752,166,0.003040897567635925,17962,14
@@ -97,7 +95,6 @@ district_code,school_code,school_name.x,Math,English,Science,All (Adjusted to be
 1255,50,Eastern Camden County Regional High School,NA,757,190,1.0893397907973918,19925,13
 1770,50,Gloucester City High School,NA,752,165,-0.033546665873917025,21031,15
 1799,111,"Kipp: Cooper Norcross, A New Jersey Nonprofit Corporation",NA,707,130,-3.187887722020633,NA,18
-1801,113,"Camden Prep, Inc.",NA,715,150,-2.1230206601775983,NA,48
 1802,112,"Mastery Schools Of Camden, Inc.",NA,709,134,-2.9582585200014275,NA,14
 1880,50,Haddon Heights Jr./Sr. High School,NA,760,179,0.8117950153198,19119,11
 1890,50,Haddon Township High School,NA,751,189,0.8029153825968572,16884,11
@@ -176,7 +173,6 @@ district_code,school_code,school_name.x,Math,English,Science,All (Adjusted to be
 2210,5,Hoboken High School,NA,770,170,0.8989016856107928,22327,13
 2295,30,County Prep High School,NA,795,197,2.927752751695146,24023,9
 2295,50,High Tech High School,NA,787,206,2.9239250296571475,24023,8
-2295,300,Academy Of Career And Technical Education,NA,755,157,-0.20132875102685,24023,41
 2295,304,Academy Of Technology Design,NA,776,159,0.7462753325126917,24023,19
 2390,2,Infinity Institute,NA,810,219,4.357271259306765,28117,11
 2390,50,Henry Snyder High School,NA,711,155,-2.106640739475821,28117,8
@@ -197,7 +193,6 @@ district_code,school_code,school_name.x,Math,English,Science,All (Adjusted to be
 1376,50,South Hunterdon Regional High School,NA,733,180,-0.27588322265406423,29016,7
 2300,50,Hunterdon Central Regional High School District,771,757,185,0.6997311663361703,27523,10
 2308,30,Hunterdon Polytech Bartles Corner Campus,NA,762,198,1.5902376689623003,14577,24
-2308,300,Hunterdon County Academies,NA,789,245,4.4341189521307065,14577,93
 3660,50,North Hunterdon High School,NA,757,193,1.1991024811220508,26290,10
 3660,60,Voorhees High School,NA,765,210,2.1542068526404266,26290,9
 1245,50,Hightstown High School,771,735,163,-1.0212636601609275,21175,12
@@ -208,7 +203,6 @@ district_code,school_code,school_name.x,Math,English,Science,All (Adjusted to be
 1950,60,Hamilton West-Watson,762,713,154,-2.576626372798022,18438,12
 2280,30,Hopewell Valley Central High School,770,759,212,1.7364291929688516,26049,10
 2580,40,Lawrence High School,NA,749,183,0.5001110536945457,21458,12
-3103,55,Mercer High School,NA,NA,NA,0,95262,7
 3105,300,Mercer County Technical School Culinary Arts Academy,NA,746,144,-1.051722342905511,22246,9
 3105,302,Mercer County Technical School Stem Academy,NA,771,208,2.3308685705163024,22246,12
 3105,304,Mercer County Technical School Health Sciences Academy,NA,759,175,0.6238052874270912,22246,12
@@ -420,7 +414,6 @@ district_code,school_code,school_name.x,Math,English,Science,All (Adjusted to be
 6101,992,College Achieve Central Charter School,NA,772,155,0.4333671822404921,NA,16
 6103,994,Empowerment Academy Charter School,NA,747,NA,0.05655221602296557,NA,12
 6107,998,Camden'S Promise Charter School,732,714,143,-3.970804132795891,NA,12
-6109,953,Lead Charter School,NA,NA,131,-1.5422734095421682,NA,49
 6183,914,Trenton Stem-To-Civics Charter School,NA,730,134,-2.0838295633449917,NA,23
 6720,930,Hoboken Charter School,NA,750,150,-0.6656390657502054,NA,14
 7021,986,People'S Achieve Community Charter School,NA,744,153,-0.8057132201845281,NA,31
@@ -435,6 +428,5 @@ district_code,school_code,school_name.x,Math,English,Science,All (Adjusted to be
 7892,909,College Achieve Paterson Charter School,NA,753,135,-1.089534094994009,NA,20
 7893,918,Ocean Academy Charter School,NA,740,NA,-0.23492410286251297,NA,9
 7895,920,Achievers Early College Prep Charter School,NA,737,157,-0.9508392853037948,NA,18
-7902,941,Mccorristin Charter School,711,718,138,-4.710531878884767,NA,120
 8010,980,Union County Teams Charter School,NA,734,159,-1.0025825808001796,NA,38
 8060,990,University Academy Charter High School,NA,723,138,-2.2289556284642584,NA,10

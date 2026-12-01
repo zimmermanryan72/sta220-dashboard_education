@@ -104,7 +104,8 @@ all_school_data <- budget_scores_ratios |>
   ) |> 
   ungroup()
 
-#Now we want to make the names of the Score columns better for our App layout. Then
+#Now we want to make the names of the Score columns better for our App layout. 
+#Also we take out the outliers See ReadMe for reasoning. Then
 #we also choose just the columns that are important to us.
 school_data <- all_school_data |> 
   rename(
@@ -112,7 +113,9 @@ school_data <- all_school_data |>
     English = english_mean_scale_score,
     Science = science_mean_scale_score,
     `All (Adjusted to be on the same scale)` = z_score_total
-  ) |> 
+  )|> 
+  filter(students_per_teacher < 40 | is.na(students_per_teacher)) |> 
+  filter(budget_per_pupil < 35000 | is.na(budget_per_pupil)) |> 
   select("district_code", "school_code", "school_name.x", "Math", "English", "Science", 
          "All (Adjusted to be on the same scale)", "budget_per_pupil", "students_per_teacher")
 

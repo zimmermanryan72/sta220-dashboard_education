@@ -34,8 +34,10 @@ New Jersey, its officer, employees, or agents.
 data/: raw files, never edited by hand, as well as edited files.
 scripts/: run in order by number.
 output/: made by the scripts.
+app/: the data and scripts needed to create the dashboard
+
 ## Who made it, and when was it last updated?
-Ryan Zimmerman, 11/20/2026
+Ryan Zimmerman, 11/30/2026
 
 ##Manually Curating Data for R scripts
 __clean_test_scores for Algebra 2, 9th grade English,__
@@ -84,3 +86,28 @@ so that was deleted.
 
 Then again, we change the column names to snake case,
 tweaking them slightly to be more descriptive.
+
+#Outliers and Assumptions
+__Outliers__
+We removed some outliers from the data. Specifically, we removed 8 schools
+from the data in the merge script. Two had very high budget per student values
+and 6 had very high students per teacher values. 
+
+The two high budget per student values had no scores to go with them, 
+so they could be dropped. They did not have the important data that 
+mattered to us.
+
+The other 6 were able to be shown that the student per teacher value was
+incorrect. I have listed them below with their student per teacher value 
+if you, the reader, would like to check them yourself:
+Mccorristin Charter School - 120
+Bergen County Institute For Science And Technology - 95
+Hunterdon County Academies - 93
+Lead Charter School - 49
+Camden Prep, Inc. - 48
+Academy Of Career And Technical Education - 41
+This leaves us with a more compact graph that is easily visible. I'm sure there
+are other inaccuracies in the data, but I cannot go through them all by hand to 
+make sure. 
+
+__Assumptions__
