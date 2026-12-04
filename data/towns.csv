@@ -1,0 +1,565 @@
+county_code,minor_civil_division_code,area_name,city_type,geographic_area_name,estimated_median_income
+1,100,Absecon city,suburban,"Absecon city, Atlantic County",73676
+1,2080,Atlantic City city,urban,"Atlantic City city, Atlantic County",41028
+1,7810,Brigantine city,suburban,"Brigantine city, Atlantic County",97250
+1,8680,Buena borough,suburban,"Buena borough, Atlantic County",79697
+1,8710,Buena Vista township,rural,"Buena Vista township, Atlantic County",87581
+1,15160,Corbin City city,rural,"Corbin City city, Atlantic County",84609
+1,20290,Egg Harbor township,suburban,"Egg Harbor township, Atlantic County",97190
+1,20350,Egg Harbor City city,suburban,"Egg Harbor City city, Atlantic County",71711
+1,21870,Estell Manor city,rural,"Estell Manor city, Atlantic County",97318
+1,23940,Folsom borough,rural,"Folsom borough, Atlantic County",110227
+1,25560,Galloway township,suburban,"Galloway township, Atlantic County",91229
+1,29280,Hamilton township,rural,"Hamilton township, Atlantic County",78850
+1,29430,Hammonton town,suburban,"Hammonton town, Atlantic County",78087
+1,40530,Linwood city,suburban,"Linwood city, Atlantic County",156354
+1,41370,Longport borough,suburban,"Longport borough, Atlantic County",109135
+1,43890,Margate City city,urban,"Margate City city, Atlantic County",121800
+1,49410,Mullica township,rural,"Mullica township, Atlantic County",93421
+1,52950,Northfield city,suburban,"Northfield city, Atlantic County",111599
+1,59640,Pleasantville city,urban,"Pleasantville city, Atlantic County",53661
+1,60600,Port Republic city,rural,"Port Republic city, Atlantic County",123438
+1,68430,Somers Point city,suburban,"Somers Point city, Atlantic County",71062
+1,75620,Ventnor City city,urban,"Ventnor City city, Atlantic County",68671
+1,80330,Weymouth township,rural,"Weymouth township, Atlantic County",72459
+3,700,Allendale borough,suburban,"Allendale borough, Bergen County",160162
+3,1090,Alpine borough,suburban,"Alpine borough, Bergen County",246944
+3,5170,Bergenfield borough,urban,"Bergenfield borough, Bergen County",130045
+3,6490,Bogota borough,urban,"Bogota borough, Bergen County",103299
+3,10480,Carlstadt borough,suburban,"Carlstadt borough, Bergen County",115444
+3,13570,Cliffside Park borough,urban,"Cliffside Park borough, Bergen County",93452
+3,13810,Closter borough,suburban,"Closter borough, Bergen County",190469
+3,15820,Cresskill borough,urban,"Cresskill borough, Bergen County",170376
+3,17530,Demarest borough,suburban,"Demarest borough, Bergen County",208036
+3,18400,Dumont borough,urban,"Dumont borough, Bergen County",126071
+3,19510,East Rutherford borough,suburban,"East Rutherford borough, Bergen County",97993
+3,20020,Edgewater borough,urban,"Edgewater borough, Bergen County",124050
+3,21300,Elmwood Park borough,urban,"Elmwood Park borough, Bergen County",101740
+3,21450,Emerson borough,urban,"Emerson borough, Bergen County",155536
+3,21480,Englewood city,urban,"Englewood city, Bergen County",102571
+3,21510,Englewood Cliffs borough,suburban,"Englewood Cliffs borough, Bergen County",230611
+3,22470,Fair Lawn borough,urban,"Fair Lawn borough, Bergen County",144574
+3,22560,Fairview borough,urban,"Fairview borough, Bergen County",63606
+3,24420,Fort Lee borough,urban,"Fort Lee borough, Bergen County",107274
+3,24990,Franklin Lakes borough,suburban,"Franklin Lakes borough, Bergen County",235795
+3,25770,Garfield city,urban,"Garfield city, Bergen County",79700
+3,26640,Glen Rock borough,urban,"Glen Rock borough, Bergen County",215096
+3,28680,Hackensack city,urban,"Hackensack city, Bergen County",84277
+3,30150,Harrington Park borough,suburban,"Harrington Park borough, Bergen County",180500
+3,30420,Hasbrouck Heights borough,urban,"Hasbrouck Heights borough, Bergen County",123734
+3,30540,Haworth borough,suburban,"Haworth borough, Bergen County",236765
+3,31920,Hillsdale borough,urban,"Hillsdale borough, Bergen County",186688
+3,32310,Ho-Ho-Kus borough,suburban,"Ho-Ho-Kus borough, Bergen County","250,000+"
+3,40020,Leonia borough,urban,"Leonia borough, Bergen County",129665
+3,40680,Little Ferry borough,urban,"Little Ferry borough, Bergen County",85750
+3,41100,Lodi borough,urban,"Lodi borough, Bergen County",89305
+3,42090,Lyndhurst township,urban,"Lyndhurst township, Bergen County",111711
+3,42750,Mahwah township,suburban,"Mahwah township, Bergen County",131327
+3,44880,Maywood borough,urban,"Maywood borough, Bergen County",117912
+3,46110,Midland Park borough,urban,"Midland Park borough, Bergen County",146841
+3,47610,Montvale borough,suburban,"Montvale borough, Bergen County",178269
+3,47700,Moonachie borough,suburban,"Moonachie borough, Bergen County",90260
+3,51660,New Milford borough,urban,"New Milford borough, Bergen County",114889
+3,52320,North Arlington borough,urban,"North Arlington borough, Bergen County",94201
+3,53430,Northvale borough,urban,"Northvale borough, Bergen County",127625
+3,53610,Norwood borough,suburban,"Norwood borough, Bergen County",178311
+3,53850,Oakland borough,suburban,"Oakland borough, Bergen County",162019
+3,54870,Old Tappan borough,suburban,"Old Tappan borough, Bergen County",205385
+3,54990,Oradell borough,urban,"Oradell borough, Bergen County",221322
+3,55770,Palisades Park borough,urban,"Palisades Park borough, Bergen County",94743
+3,55950,Paramus borough,suburban,"Paramus borough, Bergen County",144349
+3,56130,Park Ridge borough,urban,"Park Ridge borough, Bergen County",171029
+3,61680,Ramsey borough,suburban,"Ramsey borough, Bergen County",160996
+3,62910,Ridgefield borough,urban,"Ridgefield borough, Bergen County",118059
+3,62940,Ridgefield Park village,urban,"Ridgefield Park village, Bergen County",100718
+3,63000,Ridgewood village,urban,"Ridgewood village, Bergen County",208211
+3,63360,River Edge borough,urban,"River Edge borough, Bergen County",159028
+3,63690,River Vale township,suburban,"River Vale township, Bergen County",213666
+3,63990,Rochelle Park township,urban,"Rochelle Park township, Bergen County",110380
+3,64170,Rockleigh borough,suburban,"Rockleigh borough, Bergen County",NA
+3,65280,Rutherford borough,urban,"Rutherford borough, Bergen County",143153
+3,65340,Saddle Brook township,urban,"Saddle Brook township, Bergen County",129073
+3,65400,Saddle River borough,suburban,"Saddle River borough, Bergen County",212143
+3,68970,South Hackensack township,urban,"South Hackensack township, Bergen County",84527
+3,72360,Teaneck township,urban,"Teaneck township, Bergen County",144075
+3,72420,Tenafly borough,urban,"Tenafly borough, Bergen County",208200
+3,72480,Teterboro borough,rural,"Teterboro borough, Bergen County",24904
+3,75140,Upper Saddle River borough,suburban,"Upper Saddle River borough, Bergen County","250,000+"
+3,76400,Waldwick borough,urban,"Waldwick borough, Bergen County",177962
+3,76490,Wallington borough,urban,"Wallington borough, Bergen County",85862
+3,77135,Washington township,suburban,"Washington township, Bergen County",180133
+3,80270,Westwood borough,urban,"Westwood borough, Bergen County",165781
+3,82300,Woodcliff Lake borough,suburban,"Woodcliff Lake borough, Bergen County",213981
+3,82570,Wood-Ridge borough,urban,"Wood-Ridge borough, Bergen County",136108
+3,83050,Wyckoff township,suburban,"Wyckoff township, Bergen County",203988
+5,3370,Bass River township,rural,"Bass River township, Burlington County",75833
+5,5740,Beverly city,urban,"Beverly city, Burlington County",89458
+5,6670,Bordentown city,urban,"Bordentown city, Burlington County",103375
+5,6700,Bordentown township,suburban,"Bordentown township, Burlington County",109832
+5,8920,Burlington city,urban,"Burlington city, Burlington County",84813
+5,8950,Burlington township,suburban,"Burlington township, Burlington County",104067
+5,12670,Chesterfield township,suburban,"Chesterfield township, Burlington County",208836
+5,12940,Cinnaminson township,suburban,"Cinnaminson township, Burlington County",127606
+5,17080,Delanco township,suburban,"Delanco township, Burlington County",78710
+5,17440,Delran township,suburban,"Delran township, Burlington County",106921
+5,18790,Eastampton township,suburban,"Eastampton township, Burlington County",110000
+5,20050,Edgewater Park township,urban,"Edgewater Park township, Burlington County",84960
+5,22110,Evesham township,suburban,"Evesham township, Burlington County",118670
+5,23250,Fieldsboro borough,suburban,"Fieldsboro borough, Burlington County",91500
+5,23850,Florence township,suburban,"Florence township, Burlington County",105631
+5,29010,Hainesport township,suburban,"Hainesport township, Burlington County",142899
+5,42060,Lumberton township,suburban,"Lumberton township, Burlington County",113440
+5,43290,Mansfield township,suburban,"Mansfield township, Burlington County",115595
+5,43740,Maple Shade township,urban,"Maple Shade township, Burlington County",78904
+5,45120,Medford township,suburban,"Medford township, Burlington County",157969
+5,45210,Medford Lakes borough,urban,"Medford Lakes borough, Burlington County",141188
+5,47880,Moorestown township,suburban,"Moorestown township, Burlington County",159700
+5,48900,Mount Holly township,urban,"Mount Holly township, Burlington County",82798
+5,49020,Mount Laurel township,suburban,"Mount Laurel township, Burlington County",118802
+5,51510,New Hanover township,suburban,"New Hanover township, Burlington County",107292
+5,53070,North Hanover township,suburban,"North Hanover township, Burlington County",86683
+5,55800,Palmyra borough,urban,"Palmyra borough, Burlington County",89574
+5,57480,Pemberton borough,suburban,"Pemberton borough, Burlington County",90899
+5,57510,Pemberton township,suburban,"Pemberton township, Burlington County",80843
+5,63510,Riverside township,urban,"Riverside township, Burlington County",75833
+5,63660,Riverton borough,urban,"Riverton borough, Burlington County",121198
+5,66810,Shamong township,rural,"Shamong township, Burlington County",128271
+5,68610,Southampton township,rural,"Southampton township, Burlington County",97995
+5,69990,Springfield township,rural,"Springfield township, Burlington County",146157
+5,72060,Tabernacle township,rural,"Tabernacle township, Burlington County",120735
+5,77150,Washington township,rural,"Washington township, Burlington County",81250
+5,78200,Westampton township,suburban,"Westampton township, Burlington County",126312
+5,81440,Willingboro township,urban,"Willingboro township, Burlington County",98200
+5,82420,Woodland township,rural,"Woodland township, Burlington County",138750
+5,82960,Wrightstown borough,suburban,"Wrightstown borough, Burlington County",49500
+7,2200,Audubon borough,urban,"Audubon borough, Camden County",115789
+7,2230,Audubon Park borough,urban,"Audubon Park borough, Camden County",56619
+7,3250,Barrington borough,urban,"Barrington borough, Camden County",87290
+7,4750,Bellmawr borough,urban,"Bellmawr borough, Camden County",76654
+7,5440,Berlin borough,suburban,"Berlin borough, Camden County",102855
+7,5470,Berlin township,suburban,"Berlin township, Camden County",75238
+7,8170,Brooklawn borough,urban,"Brooklawn borough, Camden County",59063
+7,10000,Camden city,urban,"Camden city, Camden County",40546
+7,12280,Cherry Hill township,urban,"Cherry Hill township, Camden County",121502
+7,12550,Chesilhurst borough,suburban,"Chesilhurst borough, Camden County",91683
+7,13420,Clementon borough,suburban,"Clementon borough, Camden County",62979
+7,14260,Collingswood borough,urban,"Collingswood borough, Camden County",90184
+7,26070,Gibbsboro borough,suburban,"Gibbsboro borough, Camden County",100313
+7,26760,Gloucester township,suburban,"Gloucester township, Camden County",101119
+7,26820,Gloucester City city,urban,"Gloucester City city, Camden County",64938
+7,28740,Haddon township,urban,"Haddon township, Camden County",115298
+7,28770,Haddonfield borough,urban,"Haddonfield borough, Camden County",200400
+7,28800,Haddon Heights borough,urban,"Haddon Heights borough, Camden County",133125
+7,32220,Hi-Nella borough,urban,"Hi-Nella borough, Camden County",72500
+7,39210,Laurel Springs borough,urban,"Laurel Springs borough, Camden County",118750
+7,39420,Lawnside borough,suburban,"Lawnside borough, Camden County",71607
+7,40440,Lindenwold borough,urban,"Lindenwold borough, Camden County",55954
+7,42630,Magnolia borough,urban,"Magnolia borough, Camden County",100511
+7,45510,Merchantville borough,urban,"Merchantville borough, Camden County",90706
+7,48750,Mount Ephraim borough,urban,"Mount Ephraim borough, Camden County",79804
+7,53880,Oaklyn borough,urban,"Oaklyn borough, Camden County",84394
+7,57660,Pennsauken township,urban,"Pennsauken township, Camden County",87680
+7,58770,Pine Hill borough,suburban,"Pine Hill borough, Camden County",72588
+7,65160,Runnemede borough,urban,"Runnemede borough, Camden County",91302
+7,68340,Somerdale borough,urban,"Somerdale borough, Camden County",85625
+7,71220,Stratford borough,urban,"Stratford borough, Camden County",98427
+7,72240,Tavistock borough,rural,"Tavistock borough, Camden County",NA
+7,76220,Voorhees township,suburban,"Voorhees township, Camden County",105473
+7,77630,Waterford township,suburban,"Waterford township, Camden County",111791
+7,81740,Winslow township,suburban,"Winslow township, Camden County",99093
+7,82450,Woodlynne borough,urban,"Woodlynne borough, Camden County",74808
+9,2320,Avalon borough,suburban,"Avalon borough, Cape May County",139167
+9,10270,Cape May city,suburban,"Cape May city, Cape May County",62576
+9,10330,Cape May Point borough,suburban,"Cape May Point borough, Cape May County",86125
+9,17560,Dennis township,rural,"Dennis township, Cape May County",105506
+9,41610,Lower township,suburban,"Lower township, Cape May County",84962
+9,45810,Middle township,suburban,"Middle township, Cape May County",83508
+9,53490,North Wildwood city,suburban,"North Wildwood city, Cape May County",90833
+9,54360,Ocean City city,suburban,"Ocean City city, Cape May County",101782
+9,66390,Sea Isle City city,suburban,"Sea Isle City city, Cape May County",108359
+9,71010,Stone Harbor borough,suburban,"Stone Harbor borough, Cape May County",169167
+9,74810,Upper township,rural,"Upper township, Cape May County",111991
+9,78530,West Cape May borough,suburban,"West Cape May borough, Cape May County",91250
+9,80210,West Wildwood borough,suburban,"West Wildwood borough, Cape May County",74432
+9,81170,Wildwood city,urban,"Wildwood city, Cape May County",75222
+9,81200,Wildwood Crest borough,suburban,"Wildwood Crest borough, Cape May County",69089
+9,81890,Woodbine borough,rural,"Woodbine borough, Cape May County",46078
+11,7600,Bridgeton city,urban,"Bridgeton city, Cumberland County",55781
+11,14710,Commercial township,rural,"Commercial township, Cumberland County",55733
+11,16900,Deerfield township,rural,"Deerfield township, Cumberland County",85094
+11,18220,Downe township,rural,"Downe township, Cumberland County",67708
+11,22350,Fairfield township,rural,"Fairfield township, Cumberland County",60929
+11,28170,Greenwich township,rural,"Greenwich township, Cumberland County",83125
+11,33120,Hopewell township,rural,"Hopewell township, Cumberland County",100202
+11,39450,Lawrence township,rural,"Lawrence township, Cumberland County",85515
+11,44580,Maurice River township,rural,"Maurice River township, Cumberland County",76964
+11,46680,Millville city,suburban,"Millville city, Cumberland County",70275
+11,67020,Shiloh borough,suburban,"Shiloh borough, Cumberland County",70625
+11,71160,Stow Creek township,rural,"Stow Creek township, Cumberland County",105139
+11,74870,Upper Deerfield township,rural,"Upper Deerfield township, Cumberland County",82946
+11,76070,Vineland city,suburban,"Vineland city, Cumberland County",67860
+13,4695,Belleville township,urban,"Belleville township, Essex County",90140
+13,6260,Bloomfield township,urban,"Bloomfield township, Essex County",103604
+13,9250,Caldwell borough,urban,"Caldwell borough, Essex County",96824
+13,11200,Cedar Grove township,suburban,"Cedar Grove township, Essex County",151263
+13,13045,City of Orange township,urban,"City of Orange township, Essex County",52847
+13,19390,East Orange city,urban,"East Orange city, Essex County",60830
+13,21840,Essex Fells borough,suburban,"Essex Fells borough, Essex County","250,000+"
+13,22385,Fairfield township,suburban,"Fairfield township, Essex County",115980
+13,26610,Glen Ridge borough,urban,"Glen Ridge borough, Essex County","250,000+"
+13,34450,Irvington township,urban,"Irvington township, Essex County",61609
+13,40890,Livingston township,suburban,"Livingston township, Essex County",229806
+13,43800,Maplewood township,urban,"Maplewood township, Essex County",173500
+13,46380,Millburn township,suburban,"Millburn township, Essex County","250,000+"
+13,47500,Montclair township,urban,"Montclair township, Essex County",151075
+13,51000,Newark city,urban,"Newark city, Essex County",52060
+13,52620,North Caldwell borough,suburban,"North Caldwell borough, Essex County",208245
+13,53680,Nutley township,urban,"Nutley township, Essex County",119734
+13,64590,Roseland borough,suburban,"Roseland borough, Essex County",164458
+13,69274,South Orange Village township,urban,"South Orange Village township, Essex County",196481
+13,75815,Verona township,urban,"Verona township, Essex County",161843
+13,78510,West Caldwell township,suburban,"West Caldwell township, Essex County",158467
+13,79800,West Orange township,urban,"West Orange township, Essex County",129753
+15,13360,Clayton borough,suburban,"Clayton borough, Gloucester County",90274
+15,17710,Deptford township,suburban,"Deptford township, Gloucester County",91706
+15,19180,East Greenwich township,suburban,"East Greenwich township, Gloucester County",148814
+15,21060,Elk township,rural,"Elk township, Gloucester County",141382
+15,24840,Franklin township,suburban,"Franklin township, Gloucester County",110197
+15,26340,Glassboro borough,suburban,"Glassboro borough, Gloucester County",87278
+15,28185,Greenwich township,suburban,"Greenwich township, Gloucester County",92128
+15,30180,Harrison township,suburban,"Harrison township, Gloucester County",165927
+15,41160,Logan township,suburban,"Logan township, Gloucester County",114355
+15,43440,Mantua township,suburban,"Mantua township, Gloucester County",121875
+15,47250,Monroe township,suburban,"Monroe township, Gloucester County",96980
+15,49680,National Park borough,suburban,"National Park borough, Gloucester County",82838
+15,51390,Newfield borough,suburban,"Newfield borough, Gloucester County",104107
+15,57150,Paulsboro borough,urban,"Paulsboro borough, Gloucester County",64239
+15,59070,Pitman borough,urban,"Pitman borough, Gloucester County",98489
+15,69030,South Harrison township,rural,"South Harrison township, Gloucester County",139773
+15,71850,Swedesboro borough,urban,"Swedesboro borough, Gloucester County",88542
+15,77180,Washington township,suburban,"Washington township, Gloucester County",114249
+15,78110,Wenonah borough,suburban,"Wenonah borough, Gloucester County",131667
+15,78800,West Deptford township,suburban,"West Deptford township, Gloucester County",93895
+15,80120,Westville borough,urban,"Westville borough, Gloucester County",70639
+15,82120,Woodbury city,urban,"Woodbury city, Gloucester County",77028
+15,82180,Woodbury Heights borough,suburban,"Woodbury Heights borough, Gloucester County",123083
+15,82840,Woolwich township,suburban,"Woolwich township, Gloucester County",157778
+17,3580,Bayonne city,urban,"Bayonne city, Hudson County",83887
+17,19360,East Newark borough,urban,"East Newark borough, Hudson County",48646
+17,28650,Guttenberg town,urban,"Guttenberg town, Hudson County",75683
+17,30210,Harrison town,urban,"Harrison town, Hudson County",93013
+17,32250,Hoboken city,urban,"Hoboken city, Hudson County",180579
+17,36000,Jersey City city,urban,"Jersey City city, Hudson County",97710
+17,36510,Kearny town,urban,"Kearny town, Hudson County",79154
+17,52470,North Bergen township,urban,"North Bergen township, Hudson County",78911
+17,66570,Secaucus town,urban,"Secaucus town, Hudson County",139821
+17,74630,Union City city,urban,"Union City city, Hudson County",64310
+17,77930,Weehawken township,urban,"Weehawken township, Hudson County",127763
+17,79610,West New York town,urban,"West New York town, Hudson County",71729
+19,550,Alexandria township,rural,"Alexandria township, Hunterdon County",160354
+19,5650,Bethlehem township,rural,"Bethlehem township, Hunterdon County",142434
+19,6370,Bloomsbury borough,suburban,"Bloomsbury borough, Hunterdon County",92500
+19,9280,Califon borough,suburban,"Califon borough, Hunterdon County",128194
+19,13720,Clinton town,suburban,"Clinton town, Hunterdon County",141146
+19,13750,Clinton township,suburban,"Clinton township, Hunterdon County",167109
+19,17170,Delaware township,rural,"Delaware township, Hunterdon County",194219
+19,18820,East Amwell township,rural,"East Amwell township, Hunterdon County",152361
+19,23700,Flemington borough,urban,"Flemington borough, Hunterdon County",69978
+19,24870,Franklin township,rural,"Franklin township, Hunterdon County",161169
+19,25350,Frenchtown borough,suburban,"Frenchtown borough, Hunterdon County",97917
+19,26550,Glen Gardner borough,suburban,"Glen Gardner borough, Hunterdon County",101974
+19,29460,Hampton borough,suburban,"Hampton borough, Hunterdon County",67222
+19,31320,High Bridge borough,suburban,"High Bridge borough, Hunterdon County",112467
+19,32460,Holland township,rural,"Holland township, Hunterdon County",136875
+19,37065,Kingwood township,rural,"Kingwood township, Hunterdon County",135129
+19,38610,Lambertville city,urban,"Lambertville city, Hunterdon County",109733
+19,39630,Lebanon borough,suburban,"Lebanon borough, Hunterdon County",110104
+19,39660,Lebanon township,rural,"Lebanon township, Hunterdon County",129936
+19,46260,Milford borough,suburban,"Milford borough, Hunterdon County",71806
+19,61920,Raritan township,suburban,"Raritan township, Hunterdon County",165174
+19,62250,Readington township,suburban,"Readington township, Hunterdon County",157625
+19,70980,Stockton borough,suburban,"Stockton borough, Hunterdon County",104000
+19,72510,Tewksbury township,rural,"Tewksbury township, Hunterdon County",192576
+19,74420,Union township,suburban,"Union township, Hunterdon County",137568
+19,78230,West Amwell township,rural,"West Amwell township, Hunterdon County",151250
+21,19780,East Windsor township,suburban,"East Windsor township, Mercer County",105208
+21,22185,Ewing township,suburban,"Ewing township, Mercer County",91267
+21,29310,Hamilton township,suburban,"Hamilton township, Mercer County",100771
+21,31620,Hightstown borough,urban,"Hightstown borough, Mercer County",108987
+21,33150,Hopewell borough,suburban,"Hopewell borough, Mercer County",145114
+21,33180,Hopewell township,suburban,"Hopewell township, Mercer County",178167
+21,39510,Lawrence township,suburban,"Lawrence township, Mercer County",130142
+21,57600,Pennington borough,suburban,"Pennington borough, Mercer County",192586
+21,60900,Princeton,suburban,"Princeton, Mercer County",192079
+21,63850,Robbinsville township,suburban,"Robbinsville township, Mercer County",169450
+21,74000,Trenton city,urban,"Trenton city, Mercer County",52537
+21,80240,West Windsor township,suburban,"West Windsor township, Mercer County",197190
+23,10750,Carteret borough,urban,"Carteret borough, Middlesex County",96862
+23,15550,Cranbury township,suburban,"Cranbury township, Middlesex County",216691
+23,18490,Dunellen borough,urban,"Dunellen borough, Middlesex County",86967
+23,19000,East Brunswick township,suburban,"East Brunswick township, Middlesex County",143343
+23,20230,Edison township,urban,"Edison township, Middlesex County",125145
+23,30840,Helmetta borough,suburban,"Helmetta borough, Middlesex County",98952
+23,31470,Highland Park borough,urban,"Highland Park borough, Middlesex County",104694
+23,34890,Jamesburg borough,urban,"Jamesburg borough, Middlesex County",110972
+23,45690,Metuchen borough,urban,"Metuchen borough, Middlesex County",158052
+23,45900,Middlesex borough,urban,"Middlesex borough, Middlesex County",105000
+23,46620,Milltown borough,urban,"Milltown borough, Middlesex County",140960
+23,47280,Monroe township,suburban,"Monroe township, Middlesex County",107892
+23,51210,New Brunswick city,urban,"New Brunswick city, Middlesex County",65810
+23,52560,North Brunswick township,urban,"North Brunswick township, Middlesex County",120764
+23,54705,Old Bridge township,suburban,"Old Bridge township, Middlesex County",104587
+23,58200,Perth Amboy city,urban,"Perth Amboy city, Middlesex County",61977
+23,59010,Piscataway township,urban,"Piscataway township, Middlesex County",127832
+23,59280,Plainsboro township,suburban,"Plainsboro township, Middlesex County",131638
+23,65790,Sayreville borough,suburban,"Sayreville borough, Middlesex County",99979
+23,68550,South Amboy city,urban,"South Amboy city, Middlesex County",91997
+23,68790,South Brunswick township,suburban,"South Brunswick township, Middlesex County",150933
+23,69390,South Plainfield borough,suburban,"South Plainfield borough, Middlesex County",130239
+23,69420,South River borough,urban,"South River borough, Middlesex County",96147
+23,69810,Spotswood borough,urban,"Spotswood borough, Middlesex County",105060
+23,82000,Woodbridge township,urban,"Woodbridge township, Middlesex County",108928
+25,70,Aberdeen township,urban,"Aberdeen township, Monmouth County",121795
+25,730,Allenhurst borough,suburban,"Allenhurst borough, Monmouth County",99375
+25,760,Allentown borough,suburban,"Allentown borough, Monmouth County",120714
+25,1960,Asbury Park city,urban,"Asbury Park city, Monmouth County",75544
+25,2110,Atlantic Highlands borough,urban,"Atlantic Highlands borough, Monmouth County",126080
+25,2440,Avon-by-the-Sea borough,urban,"Avon-by-the-Sea borough, Monmouth County",122635
+25,4930,Belmar borough,urban,"Belmar borough, Monmouth County",93573
+25,6970,Bradley Beach borough,urban,"Bradley Beach borough, Monmouth County",97005
+25,7750,Brielle borough,suburban,"Brielle borough, Monmouth County",172250
+25,14560,Colts Neck township,suburban,"Colts Neck township, Monmouth County",199573
+25,16660,Deal borough,suburban,"Deal borough, Monmouth County",113854
+25,19840,Eatontown borough,suburban,"Eatontown borough, Monmouth County",90463
+25,21570,Englishtown borough,urban,"Englishtown borough, Monmouth County",91111
+25,22440,Fair Haven borough,urban,"Fair Haven borough, Monmouth County","250,000+"
+25,22950,Farmingdale borough,suburban,"Farmingdale borough, Monmouth County",89327
+25,25200,Freehold borough,urban,"Freehold borough, Monmouth County",85707
+25,25230,Freehold township,suburban,"Freehold township, Monmouth County",128643
+25,30690,Hazlet township,urban,"Hazlet township, Monmouth County",122020
+25,31500,Highlands borough,urban,"Highlands borough, Monmouth County",91913
+25,32640,Holmdel township,suburban,"Holmdel township, Monmouth County",165013
+25,33300,Howell township,suburban,"Howell township, Monmouth County",134854
+25,34200,Interlaken borough,suburban,"Interlaken borough, Monmouth County",199167
+25,36480,Keansburg borough,urban,"Keansburg borough, Monmouth County",81428
+25,36810,Keyport borough,urban,"Keyport borough, Monmouth County",82321
+25,37560,Lake Como borough,urban,"Lake Como borough, Monmouth County",82045
+25,40770,Little Silver borough,suburban,"Little Silver borough, Monmouth County",240853
+25,41010,Loch Arbour village,suburban,"Loch Arbour village, Monmouth County",118750
+25,41310,Long Branch city,urban,"Long Branch city, Monmouth County",79653
+25,42990,Manalapan township,suburban,"Manalapan township, Monmouth County",152832
+25,43050,Manasquan borough,urban,"Manasquan borough, Monmouth County",142944
+25,44070,Marlboro township,suburban,"Marlboro township, Monmouth County",186292
+25,44520,Matawan borough,urban,"Matawan borough, Monmouth County",123354
+25,45990,Middletown township,suburban,"Middletown township, Monmouth County",141810
+25,46560,Millstone township,suburban,"Millstone township, Monmouth County",218472
+25,47130,Monmouth Beach borough,suburban,"Monmouth Beach borough, Monmouth County",150188
+25,49890,Neptune township,urban,"Neptune township, Monmouth County",101017
+25,49920,Neptune City borough,urban,"Neptune City borough, Monmouth County",88864
+25,54270,Ocean township,suburban,"Ocean township, Monmouth County",108626
+25,54570,Oceanport borough,suburban,"Oceanport borough, Monmouth County",126094
+25,62430,Red Bank borough,urban,"Red Bank borough, Monmouth County",97477
+25,64410,Roosevelt borough,suburban,"Roosevelt borough, Monmouth County",110000
+25,65130,Rumson borough,suburban,"Rumson borough, Monmouth County","250,000+"
+25,66240,Sea Bright borough,suburban,"Sea Bright borough, Monmouth County",143241
+25,66330,Sea Girt borough,suburban,"Sea Girt borough, Monmouth County",213750
+25,67350,Shrewsbury borough,suburban,"Shrewsbury borough, Monmouth County",178958
+25,67365,Shrewsbury township,urban,"Shrewsbury township, Monmouth County",81429
+25,70110,Spring Lake borough,suburban,"Spring Lake borough, Monmouth County",215625
+25,70140,Spring Lake Heights borough,urban,"Spring Lake Heights borough, Monmouth County",106758
+25,73020,Tinton Falls borough,suburban,"Tinton Falls borough, Monmouth County",117308
+25,74540,Union Beach borough,suburban,"Union Beach borough, Monmouth County",119250
+25,74900,Upper Freehold township,rural,"Upper Freehold township, Monmouth County",183750
+25,76460,Wall township,suburban,"Wall township, Monmouth County",142768
+25,79310,West Long Branch borough,suburban,"West Long Branch borough, Monmouth County",114271
+27,6610,Boonton town,urban,"Boonton town, Morris County",114302
+27,6640,Boonton township,suburban,"Boonton township, Morris County",192188
+27,9040,Butler borough,urban,"Butler borough, Morris County",111557
+27,12100,Chatham borough,urban,"Chatham borough, Morris County",241500
+27,12130,Chatham township,suburban,"Chatham township, Morris County",198913
+27,12580,Chester borough,suburban,"Chester borough, Morris County",171500
+27,12610,Chester township,suburban,"Chester township, Morris County",241856
+27,17650,Denville township,suburban,"Denville township, Morris County",160817
+27,18070,Dover town,urban,"Dover town, Morris County",73737
+27,19210,East Hanover township,suburban,"East Hanover township, Morris County",149583
+27,23910,Florham Park borough,suburban,"Florham Park borough, Morris County",158696
+27,29550,Hanover township,suburban,"Hanover township, Morris County",156956
+27,29700,Harding township,rural,"Harding township, Morris County",222429
+27,34980,Jefferson township,suburban,"Jefferson township, Morris County",119836
+27,37110,Kinnelon borough,suburban,"Kinnelon borough, Morris County",187438
+27,40290,Lincoln Park borough,suburban,"Lincoln Park borough, Morris County",123397
+27,41362,Long Hill township,suburban,"Long Hill township, Morris County",169079
+27,42510,Madison borough,urban,"Madison borough, Morris County",171471
+27,45330,Mendham borough,suburban,"Mendham borough, Morris County",211944
+27,45360,Mendham township,suburban,"Mendham township, Morris County","250,000+"
+27,46860,Mine Hill township,suburban,"Mine Hill township, Morris County",119583
+27,47670,Montville township,suburban,"Montville township, Morris County",169083
+27,48090,Morris township,suburban,"Morris township, Morris County",204951
+27,48210,Morris Plains borough,suburban,"Morris Plains borough, Morris County",154923
+27,48300,Morristown town,urban,"Morristown town, Morris County",121340
+27,48480,Mountain Lakes borough,suburban,"Mountain Lakes borough, Morris County","250,000+"
+27,48690,Mount Arlington borough,suburban,"Mount Arlington borough, Morris County",92264
+27,49080,Mount Olive township,suburban,"Mount Olive township, Morris County",117394
+27,50130,Netcong borough,urban,"Netcong borough, Morris County",83958
+27,56460,Parsippany-Troy Hills township,suburban,"Parsippany-Troy Hills township, Morris County",112327
+27,58110,Pequannock township,suburban,"Pequannock township, Morris County",120666
+27,61890,Randolph township,suburban,"Randolph township, Morris County",175000
+27,63300,Riverdale borough,suburban,"Riverdale borough, Morris County",102950
+27,64050,Rockaway borough,suburban,"Rockaway borough, Morris County",107053
+27,64080,Rockaway township,suburban,"Rockaway township, Morris County",141868
+27,64980,Roxbury township,suburban,"Roxbury township, Morris County",134519
+27,75890,Victory Gardens borough,urban,"Victory Gardens borough, Morris County",62550
+27,77240,Washington township,suburban,"Washington township, Morris County",165651
+27,80390,Wharton borough,urban,"Wharton borough, Morris County",85767
+29,3050,Barnegat township,suburban,"Barnegat township, Ocean County",91540
+29,3130,Barnegat Light borough,suburban,"Barnegat Light borough, Ocean County",125417
+29,3520,Bay Head borough,suburban,"Bay Head borough, Ocean County",181667
+29,3940,Beach Haven borough,suburban,"Beach Haven borough, Ocean County",144167
+29,4180,Beachwood borough,urban,"Beachwood borough, Ocean County",106858
+29,5305,Berkeley township,suburban,"Berkeley township, Ocean County",66008
+29,7420,Brick township,suburban,"Brick township, Ocean County",106130
+29,18670,Eagleswood township,rural,"Eagleswood township, Ocean County",101875
+29,30390,Harvey Cedars borough,suburban,"Harvey Cedars borough, Ocean County",146250
+29,34530,Island Heights borough,suburban,"Island Heights borough, Ocean County",109231
+29,34680,Jackson township,suburban,"Jackson township, Ocean County",115511
+29,37380,Lacey township,suburban,"Lacey township, Ocean County",102624
+29,37770,Lakehurst borough,suburban,"Lakehurst borough, Ocean County",84531
+29,38550,Lakewood township,urban,"Lakewood township, Ocean County",65101
+29,39390,Lavallette borough,suburban,"Lavallette borough, Ocean County",133056
+29,40560,Little Egg Harbor township,suburban,"Little Egg Harbor township, Ocean County",92446
+29,41250,Long Beach township,suburban,"Long Beach township, Ocean County",113224
+29,43140,Manchester township,suburban,"Manchester township, Ocean County",56885
+29,43380,Mantoloking borough,suburban,"Mantoloking borough, Ocean County","250,000+"
+29,54300,Ocean township,suburban,"Ocean township, Ocean County",100524
+29,54450,Ocean Gate borough,urban,"Ocean Gate borough, Ocean County",69397
+29,58590,Pine Beach borough,urban,"Pine Beach borough, Ocean County",142920
+29,59790,Plumsted township,rural,"Plumsted township, Ocean County",103625
+29,59880,Point Pleasant borough,urban,"Point Pleasant borough, Ocean County",115625
+29,59910,Point Pleasant Beach borough,urban,"Point Pleasant Beach borough, Ocean County",141716
+29,66450,Seaside Heights borough,urban,"Seaside Heights borough, Ocean County",47589
+29,66480,Seaside Park borough,suburban,"Seaside Park borough, Ocean County",84375
+29,67110,Ship Bottom borough,suburban,"Ship Bottom borough, Ocean County",108750
+29,69510,South Toms River borough,urban,"South Toms River borough, Ocean County",103503
+29,70320,Stafford township,suburban,"Stafford township, Ocean County",117612
+29,71640,Surf City borough,suburban,"Surf City borough, Ocean County",118750
+29,73125,Toms River township,suburban,"Toms River township, Ocean County",99547
+29,74210,Tuckerton borough,suburban,"Tuckerton borough, Ocean County",88892
+31,6340,Bloomingdale borough,suburban,"Bloomingdale borough, Passaic County",127500
+31,13690,Clifton city,urban,"Clifton city, Passaic County",98237
+31,29070,Haledon borough,urban,"Haledon borough, Passaic County",95870
+31,30570,Hawthorne borough,urban,"Hawthorne borough, Passaic County",110237
+31,40620,Little Falls township,urban,"Little Falls township, Passaic County",123307
+31,53040,North Haledon borough,suburban,"North Haledon borough, Passaic County",125313
+31,56550,Passaic city,urban,"Passaic city, Passaic County",55371
+31,57000,Paterson city,urban,"Paterson city, Passaic County",55997
+31,60090,Pompton Lakes borough,urban,"Pompton Lakes borough, Passaic County",124454
+31,61170,Prospect Park borough,urban,"Prospect Park borough, Passaic County",53125
+31,63150,Ringwood borough,suburban,"Ringwood borough, Passaic County",152414
+31,73140,Totowa borough,suburban,"Totowa borough, Passaic County",113563
+31,76730,Wanaque borough,suburban,"Wanaque borough, Passaic County",113175
+31,77840,Wayne township,suburban,"Wayne township, Passaic County",153056
+31,79460,West Milford township,suburban,"West Milford township, Passaic County",132114
+31,82423,Woodland Park borough,urban,"Woodland Park borough, Passaic County",98845
+33,880,Alloway township,rural,"Alloway township, Salem County",105156
+33,10610,Carneys Point township,suburban,"Carneys Point township, Salem County",79245
+33,21240,Elmer borough,suburban,"Elmer borough, Salem County",95357
+33,21330,Elsinboro township,rural,"Elsinboro township, Salem County",90385
+33,41640,Lower Alloways Creek township,rural,"Lower Alloways Creek township, Salem County",80000
+33,43200,Mannington township,rural,"Mannington township, Salem County",109271
+33,54810,Oldmans township,rural,"Oldmans township, Salem County",112917
+33,57750,Penns Grove borough,urban,"Penns Grove borough, Salem County",45781
+33,57870,Pennsville township,suburban,"Pennsville township, Salem County",75097
+33,58530,Pilesgrove township,rural,"Pilesgrove township, Salem County",158281
+33,59130,Pittsgrove township,rural,"Pittsgrove township, Salem County",92917
+33,61470,Quinton township,rural,"Quinton township, Salem County",86563
+33,65490,Salem city,suburban,"Salem city, Salem County",38721
+33,75110,Upper Pittsgrove township,rural,"Upper Pittsgrove township, Salem County",85521
+33,82720,Woodstown borough,suburban,"Woodstown borough, Salem County",98828
+35,4450,Bedminster township,suburban,"Bedminster township, Somerset County",123709
+35,5560,Bernards township,suburban,"Bernards township, Somerset County",194107
+35,5590,Bernardsville borough,suburban,"Bernardsville borough, Somerset County",236115
+35,6790,Bound Brook borough,urban,"Bound Brook borough, Somerset County",90571
+35,7180,Branchburg township,suburban,"Branchburg township, Somerset County",168832
+35,7720,Bridgewater township,suburban,"Bridgewater township, Somerset County",172851
+35,22890,Far Hills borough,rural,"Far Hills borough, Somerset County",143250
+35,24900,Franklin township,suburban,"Franklin township, Somerset County",124648
+35,27510,Green Brook township,suburban,"Green Brook township, Somerset County",208375
+35,31890,Hillsborough township,suburban,"Hillsborough township, Somerset County",154031
+35,43620,Manville borough,urban,"Manville borough, Somerset County",93333
+35,46590,Millstone borough,suburban,"Millstone borough, Somerset County",141709
+35,47580,Montgomery township,suburban,"Montgomery township, Somerset County",226771
+35,53280,North Plainfield borough,urban,"North Plainfield borough, Somerset County",87349
+35,57300,Peapack and Gladstone borough,suburban,"Peapack and Gladstone borough, Somerset County",202578
+35,61980,Raritan borough,urban,"Raritan borough, Somerset County",107672
+35,64320,Rocky Hill borough,suburban,"Rocky Hill borough, Somerset County",148056
+35,68460,Somerville borough,urban,"Somerville borough, Somerset County",103760
+35,68730,South Bound Brook borough,urban,"South Bound Brook borough, Somerset County",112961
+35,76940,Warren township,suburban,"Warren township, Somerset County",204063
+35,77600,Watchung borough,suburban,"Watchung borough, Somerset County",173672
+37,1330,Andover borough,suburban,"Andover borough, Sussex County",92750
+37,1360,Andover township,suburban,"Andover township, Sussex County",142225
+37,7300,Branchville borough,suburban,"Branchville borough, Sussex County",126458
+37,9160,Byram township,suburban,"Byram township, Sussex County",138854
+37,24810,Frankford township,rural,"Frankford township, Sussex County",117286
+37,24930,Franklin borough,suburban,"Franklin borough, Sussex County",92744
+37,25140,Fredon township,rural,"Fredon township, Sussex County",142903
+37,27420,Green township,rural,"Green township, Sussex County",141875
+37,29220,Hamburg borough,suburban,"Hamburg borough, Sussex County",86975
+37,29490,Hampton township,rural,"Hampton township, Sussex County",109676
+37,29850,Hardyston township,suburban,"Hardyston township, Sussex County",120392
+37,32910,Hopatcong borough,suburban,"Hopatcong borough, Sussex County",115758
+37,37440,Lafayette township,rural,"Lafayette township, Sussex County",129038
+37,47430,Montague township,rural,"Montague township, Sussex County",101250
+37,51930,Newton town,suburban,"Newton town, Sussex County",76221
+37,54660,Ogdensburg borough,suburban,"Ogdensburg borough, Sussex County",105551
+37,65700,Sandyston township,rural,"Sandyston township, Sussex County",104219
+37,69690,Sparta township,suburban,"Sparta township, Sussex County",167963
+37,70380,Stanhope borough,suburban,"Stanhope borough, Sussex County",139205
+37,70890,Stillwater township,rural,"Stillwater township, Sussex County",123134
+37,71670,Sussex borough,urban,"Sussex borough, Sussex County",75500
+37,75740,Vernon township,suburban,"Vernon township, Sussex County",115873
+37,76640,Walpack township,rural,"Walpack township, Sussex County",NA
+37,76790,Wantage township,rural,"Wantage township, Sussex County",99599
+39,5320,Berkeley Heights township,suburban,"Berkeley Heights township, Union County",204658
+39,13150,Clark township,urban,"Clark township, Union County",133504
+39,15640,Cranford township,urban,"Cranford township, Union County",155972
+39,21000,Elizabeth city,urban,"Elizabeth city, Union County",66555
+39,22860,Fanwood borough,urban,"Fanwood borough, Union County",195529
+39,25800,Garwood borough,urban,"Garwood borough, Union County",110670
+39,31980,Hillside township,urban,"Hillside township, Union County",99528
+39,36690,Kenilworth borough,urban,"Kenilworth borough, Union County",118611
+39,40350,Linden city,urban,"Linden city, Union County",92915
+39,48510,Mountainside borough,suburban,"Mountainside borough, Union County",211538
+39,51810,New Providence borough,urban,"New Providence borough, Union County",161599
+39,59190,Plainfield city,urban,"Plainfield city, Union County",85908
+39,61530,Rahway city,urban,"Rahway city, Union County",91461
+39,64620,Roselle borough,urban,"Roselle borough, Union County",92762
+39,64650,Roselle Park borough,urban,"Roselle Park borough, Union County",109679
+39,66060,Scotch Plains township,suburban,"Scotch Plains township, Union County",183655
+39,70020,Springfield township,urban,"Springfield township, Union County",155906
+39,71430,Summit city,urban,"Summit city, Union County",190304
+39,74480,Union township,urban,"Union township, Union County",119464
+39,79040,Westfield town,urban,"Westfield town, Union County",232629
+39,81650,Winfield township,urban,"Winfield township, Union County",64052
+41,670,Allamuchy township,suburban,"Allamuchy township, Warren County",131626
+41,1030,Alpha borough,suburban,"Alpha borough, Warren County",90333
+41,4990,Belvidere town,suburban,"Belvidere town, Warren County",95714
+41,6160,Blairstown township,rural,"Blairstown township, Warren County",124231
+41,24960,Franklin township,rural,"Franklin township, Warren County",132697
+41,25320,Frelinghuysen township,rural,"Frelinghuysen township, Warren County",122727
+41,28260,Greenwich township,suburban,"Greenwich township, Warren County",169079
+41,28710,Hackettstown town,suburban,"Hackettstown town, Warren County",93083
+41,29820,Hardwick township,rural,"Hardwick township, Warren County",124625
+41,30090,Harmony township,rural,"Harmony township, Warren County",92176
+41,33060,Hope township,rural,"Hope township, Warren County",105625
+41,33930,Independence township,suburban,"Independence township, Warren County",92243
+41,37320,Knowlton township,rural,"Knowlton township, Warren County",97734
+41,40110,Liberty township,rural,"Liberty township, Warren County",120494
+41,41490,Lopatcong township,suburban,"Lopatcong township, Warren County",91114
+41,43320,Mansfield township,suburban,"Mansfield township, Warren County",88845
+41,55530,Oxford township,suburban,"Oxford township, Warren County",102600
+41,58350,Phillipsburg town,urban,"Phillipsburg town, Warren County",68324
+41,59820,Pohatcong township,suburban,"Pohatcong township, Warren County",103611
+41,77270,Washington borough,urban,"Washington borough, Warren County",81336
+41,77300,Washington township,suburban,"Washington township, Warren County",144444
+41,80570,White township,rural,"White township, Warren County",75726

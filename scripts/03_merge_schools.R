@@ -122,4 +122,4 @@ school_data <- all_school_data |>
   
   
 #Save to app data so we can use it in the figures
-write_csv(school_data, "app/data/school_data.csv")
+write_csv(school_data, "data/school_data.csv")

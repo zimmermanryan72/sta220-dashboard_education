@@ -1,0 +1,565 @@
+county_code,minor_civil_division_code,area_name,city_type
+001,00100,Absecon city,suburban
+001,02080,Atlantic City city,urban
+001,07810,Brigantine city,suburban
+001,08680,Buena borough,suburban
+001,08710,Buena Vista township,rural
+001,15160,Corbin City city,rural
+001,20290,Egg Harbor township,suburban
+001,20350,Egg Harbor City city,suburban
+001,21870,Estell Manor city,rural
+001,23940,Folsom borough,rural
+001,25560,Galloway township,suburban
+001,29280,Hamilton township,rural
+001,29430,Hammonton town,suburban
+001,40530,Linwood city,suburban
+001,41370,Longport borough,suburban
+001,43890,Margate City city,urban
+001,49410,Mullica township,rural
+001,52950,Northfield city,suburban
+001,59640,Pleasantville city,urban
+001,60600,Port Republic city,rural
+001,68430,Somers Point city,suburban
+001,75620,Ventnor City city,urban
+001,80330,Weymouth township,rural
+003,00700,Allendale borough,suburban
+003,01090,Alpine borough,suburban
+003,05170,Bergenfield borough,urban
+003,06490,Bogota borough,urban
+003,10480,Carlstadt borough,suburban
+003,13570,Cliffside Park borough,urban
+003,13810,Closter borough,suburban
+003,15820,Cresskill borough,urban
+003,17530,Demarest borough,suburban
+003,18400,Dumont borough,urban
+003,19510,East Rutherford borough,suburban
+003,20020,Edgewater borough,urban
+003,21300,Elmwood Park borough,urban
+003,21450,Emerson borough,urban
+003,21480,Englewood city,urban
+003,21510,Englewood Cliffs borough,suburban
+003,22470,Fair Lawn borough,urban
+003,22560,Fairview borough,urban
+003,24420,Fort Lee borough,urban
+003,24990,Franklin Lakes borough,suburban
+003,25770,Garfield city,urban
+003,26640,Glen Rock borough,urban
+003,28680,Hackensack city,urban
+003,30150,Harrington Park borough,suburban
+003,30420,Hasbrouck Heights borough,urban
+003,30540,Haworth borough,suburban
+003,31920,Hillsdale borough,urban
+003,32310,Ho-Ho-Kus borough,suburban
+003,40020,Leonia borough,urban
+003,40680,Little Ferry borough,urban
+003,41100,Lodi borough,urban
+003,42090,Lyndhurst township,urban
+003,42750,Mahwah township,suburban
+003,44880,Maywood borough,urban
+003,46110,Midland Park borough,urban
+003,47610,Montvale borough,suburban
+003,47700,Moonachie borough,suburban
+003,51660,New Milford borough,urban
+003,52320,North Arlington borough,urban
+003,53430,Northvale borough,urban
+003,53610,Norwood borough,suburban
+003,53850,Oakland borough,suburban
+003,54870,Old Tappan borough,suburban
+003,54990,Oradell borough,urban
+003,55770,Palisades Park borough,urban
+003,55950,Paramus borough,suburban
+003,56130,Park Ridge borough,urban
+003,61680,Ramsey borough,suburban
+003,62910,Ridgefield borough,urban
+003,62940,Ridgefield Park village,urban
+003,63000,Ridgewood village,urban
+003,63360,River Edge borough,urban
+003,63690,River Vale township,suburban
+003,63990,Rochelle Park township,urban
+003,64170,Rockleigh borough,suburban
+003,65280,Rutherford borough,urban
+003,65340,Saddle Brook township,urban
+003,65400,Saddle River borough,suburban
+003,68970,South Hackensack township,urban
+003,72360,Teaneck township,urban
+003,72420,Tenafly borough,urban
+003,72480,Teterboro borough,rural
+003,75140,Upper Saddle River borough,suburban
+003,76400,Waldwick borough,urban
+003,76490,Wallington borough,urban
+003,77135,Washington township,suburban
+003,80270,Westwood borough,urban
+003,82300,Woodcliff Lake borough,suburban
+003,82570,Wood-Ridge borough,urban
+003,83050,Wyckoff township,suburban
+005,03370,Bass River township,rural
+005,05740,Beverly city,urban
+005,06670,Bordentown city,urban
+005,06700,Bordentown township,suburban
+005,08920,Burlington city,urban
+005,08950,Burlington township,suburban
+005,12670,Chesterfield township,suburban
+005,12940,Cinnaminson township,suburban
+005,17080,Delanco township,suburban
+005,17440,Delran township,suburban
+005,18790,Eastampton township,suburban
+005,20050,Edgewater Park township,urban
+005,22110,Evesham township,suburban
+005,23250,Fieldsboro borough,suburban
+005,23850,Florence township,suburban
+005,29010,Hainesport township,suburban
+005,42060,Lumberton township,suburban
+005,43290,Mansfield township,suburban
+005,43740,Maple Shade township,urban
+005,45120,Medford township,suburban
+005,45210,Medford Lakes borough,urban
+005,47880,Moorestown township,suburban
+005,48900,Mount Holly township,urban
+005,49020,Mount Laurel township,suburban
+005,51510,New Hanover township,suburban
+005,53070,North Hanover township,suburban
+005,55800,Palmyra borough,urban
+005,57480,Pemberton borough,suburban
+005,57510,Pemberton township,suburban
+005,63510,Riverside township,urban
+005,63660,Riverton borough,urban
+005,66810,Shamong township,rural
+005,68610,Southampton township,rural
+005,69990,Springfield township,rural
+005,72060,Tabernacle township,rural
+005,77150,Washington township,rural
+005,78200,Westampton township,suburban
+005,81440,Willingboro township,urban
+005,82420,Woodland township,rural
+005,82960,Wrightstown borough,suburban
+007,02200,Audubon borough,urban
+007,02230,Audubon Park borough,urban
+007,03250,Barrington borough,urban
+007,04750,Bellmawr borough,urban
+007,05440,Berlin borough,suburban
+007,05470,Berlin township,suburban
+007,08170,Brooklawn borough,urban
+007,10000,Camden city,urban
+007,12280,Cherry Hill township,urban
+007,12550,Chesilhurst borough,suburban
+007,13420,Clementon borough,suburban
+007,14260,Collingswood borough,urban
+007,26070,Gibbsboro borough,suburban
+007,26760,Gloucester township,suburban
+007,26820,Gloucester City city,urban
+007,28740,Haddon township,urban
+007,28770,Haddonfield borough,urban
+007,28800,Haddon Heights borough,urban
+007,32220,Hi-Nella borough,urban
+007,39210,Laurel Springs borough,urban
+007,39420,Lawnside borough,suburban
+007,40440,Lindenwold borough,urban
+007,42630,Magnolia borough,urban
+007,45510,Merchantville borough,urban
+007,48750,Mount Ephraim borough,urban
+007,53880,Oaklyn borough,urban
+007,57660,Pennsauken township,urban
+007,58770,Pine Hill borough,suburban
+007,65160,Runnemede borough,urban
+007,68340,Somerdale borough,urban
+007,71220,Stratford borough,urban
+007,72240,Tavistock borough,rural
+007,76220,Voorhees township,suburban
+007,77630,Waterford township,suburban
+007,81740,Winslow township,suburban
+007,82450,Woodlynne borough,urban
+009,02320,Avalon borough,suburban
+009,10270,Cape May city,suburban
+009,10330,Cape May Point borough,suburban
+009,17560,Dennis township,rural
+009,41610,Lower township,suburban
+009,45810,Middle township,suburban
+009,53490,North Wildwood city,suburban
+009,54360,Ocean City city,suburban
+009,66390,Sea Isle City city,suburban
+009,71010,Stone Harbor borough,suburban
+009,74810,Upper township,rural
+009,78530,West Cape May borough,suburban
+009,80210,West Wildwood borough,suburban
+009,81170,Wildwood city,urban
+009,81200,Wildwood Crest borough,suburban
+009,81890,Woodbine borough,rural
+011,07600,Bridgeton city,urban
+011,14710,Commercial township,rural
+011,16900,Deerfield township,rural
+011,18220,Downe township,rural
+011,22350,Fairfield township,rural
+011,28170,Greenwich township,rural
+011,33120,Hopewell township,rural
+011,39450,Lawrence township,rural
+011,44580,Maurice River township,rural
+011,46680,Millville city,suburban
+011,67020,Shiloh borough,suburban
+011,71160,Stow Creek township,rural
+011,74870,Upper Deerfield township,rural
+011,76070,Vineland city,suburban
+013,04695,Belleville township,urban
+013,06260,Bloomfield township,urban
+013,09250,Caldwell borough,urban
+013,11200,Cedar Grove township,suburban
+013,13045,City of Orange township,urban
+013,19390,East Orange city,urban
+013,21840,Essex Fells borough,suburban
+013,22385,Fairfield township,suburban
+013,26610,Glen Ridge borough,urban
+013,34450,Irvington township,urban
+013,40890,Livingston township,suburban
+013,43800,Maplewood township,urban
+013,46380,Millburn township,suburban
+013,47500,Montclair township,urban
+013,51000,Newark city,urban
+013,52620,North Caldwell borough,suburban
+013,53680,Nutley township,urban
+013,64590,Roseland borough,suburban
+013,69274,South Orange Village township,urban
+013,75815,Verona township,urban
+013,78510,West Caldwell township,suburban
+013,79800,West Orange township,urban
+015,13360,Clayton borough,suburban
+015,17710,Deptford township,suburban
+015,19180,East Greenwich township,suburban
+015,21060,Elk township,rural
+015,24840,Franklin township,suburban
+015,26340,Glassboro borough,suburban
+015,28185,Greenwich township,suburban
+015,30180,Harrison township,suburban
+015,41160,Logan township,suburban
+015,43440,Mantua township,suburban
+015,47250,Monroe township,suburban
+015,49680,National Park borough,suburban
+015,51390,Newfield borough,suburban
+015,57150,Paulsboro borough,urban
+015,59070,Pitman borough,urban
+015,69030,South Harrison township,rural
+015,71850,Swedesboro borough,urban
+015,77180,Washington township,suburban
+015,78110,Wenonah borough,suburban
+015,78800,West Deptford township,suburban
+015,80120,Westville borough,urban
+015,82120,Woodbury city,urban
+015,82180,Woodbury Heights borough,suburban
+015,82840,Woolwich township,suburban
+017,03580,Bayonne city,urban
+017,19360,East Newark borough,urban
+017,28650,Guttenberg town,urban
+017,30210,Harrison town,urban
+017,32250,Hoboken city,urban
+017,36000,Jersey City city,urban
+017,36510,Kearny town,urban
+017,52470,North Bergen township,urban
+017,66570,Secaucus town,urban
+017,74630,Union City city,urban
+017,77930,Weehawken township,urban
+017,79610,West New York town,urban
+019,00550,Alexandria township,rural
+019,05650,Bethlehem township,rural
+019,06370,Bloomsbury borough,suburban
+019,09280,Califon borough,suburban
+019,13720,Clinton town,suburban
+019,13750,Clinton township,suburban
+019,17170,Delaware township,rural
+019,18820,East Amwell township,rural
+019,23700,Flemington borough,urban
+019,24870,Franklin township,rural
+019,25350,Frenchtown borough,suburban
+019,26550,Glen Gardner borough,suburban
+019,29460,Hampton borough,suburban
+019,31320,High Bridge borough,suburban
+019,32460,Holland township,rural
+019,37065,Kingwood township,rural
+019,38610,Lambertville city,urban
+019,39630,Lebanon borough,suburban
+019,39660,Lebanon township,rural
+019,46260,Milford borough,suburban
+019,61920,Raritan township,suburban
+019,62250,Readington township,suburban
+019,70980,Stockton borough,suburban
+019,72510,Tewksbury township,rural
+019,74420,Union township,suburban
+019,78230,West Amwell township,rural
+021,19780,East Windsor township,suburban
+021,22185,Ewing township,suburban
+021,29310,Hamilton township,suburban
+021,31620,Hightstown borough,urban
+021,33150,Hopewell borough,suburban
+021,33180,Hopewell township,suburban
+021,39510,Lawrence township,suburban
+021,57600,Pennington borough,suburban
+021,60900,Princeton,suburban
+021,63850,Robbinsville township,suburban
+021,74000,Trenton city,urban
+021,80240,West Windsor township,suburban
+023,10750,Carteret borough,urban
+023,15550,Cranbury township,suburban
+023,18490,Dunellen borough,urban
+023,19000,East Brunswick township,suburban
+023,20230,Edison township,urban
+023,30840,Helmetta borough,suburban
+023,31470,Highland Park borough,urban
+023,34890,Jamesburg borough,urban
+023,45690,Metuchen borough,urban
+023,45900,Middlesex borough,urban
+023,46620,Milltown borough,urban
+023,47280,Monroe township,suburban
+023,51210,New Brunswick city,urban
+023,52560,North Brunswick township,urban
+023,54705,Old Bridge township,suburban
+023,58200,Perth Amboy city,urban
+023,59010,Piscataway township,urban
+023,59280,Plainsboro township,suburban
+023,65790,Sayreville borough,suburban
+023,68550,South Amboy city,urban
+023,68790,South Brunswick township,suburban
+023,69390,South Plainfield borough,suburban
+023,69420,South River borough,urban
+023,69810,Spotswood borough,urban
+023,82000,Woodbridge township,urban
+025,00070,Aberdeen township,urban
+025,00730,Allenhurst borough,suburban
+025,00760,Allentown borough,suburban
+025,01960,Asbury Park city,urban
+025,02110,Atlantic Highlands borough,urban
+025,02440,Avon-by-the-Sea borough,urban
+025,04930,Belmar borough,urban
+025,06970,Bradley Beach borough,urban
+025,07750,Brielle borough,suburban
+025,14560,Colts Neck township,suburban
+025,16660,Deal borough,suburban
+025,19840,Eatontown borough,suburban
+025,21570,Englishtown borough,urban
+025,22440,Fair Haven borough,urban
+025,22950,Farmingdale borough,suburban
+025,25200,Freehold borough,urban
+025,25230,Freehold township,suburban
+025,30690,Hazlet township,urban
+025,31500,Highlands borough,urban
+025,32640,Holmdel township,suburban
+025,33300,Howell township,suburban
+025,34200,Interlaken borough,suburban
+025,36480,Keansburg borough,urban
+025,36810,Keyport borough,urban
+025,37560,Lake Como borough,urban
+025,40770,Little Silver borough,suburban
+025,41010,Loch Arbour village,suburban
+025,41310,Long Branch city,urban
+025,42990,Manalapan township,suburban
+025,43050,Manasquan borough,urban
+025,44070,Marlboro township,suburban
+025,44520,Matawan borough,urban
+025,45990,Middletown township,suburban
+025,46560,Millstone township,suburban
+025,47130,Monmouth Beach borough,suburban
+025,49890,Neptune township,urban
+025,49920,Neptune City borough,urban
+025,54270,Ocean township,suburban
+025,54570,Oceanport borough,suburban
+025,62430,Red Bank borough,urban
+025,64410,Roosevelt borough,suburban
+025,65130,Rumson borough,suburban
+025,66240,Sea Bright borough,suburban
+025,66330,Sea Girt borough,suburban
+025,67350,Shrewsbury borough,suburban
+025,67365,Shrewsbury township,urban
+025,70110,Spring Lake borough,suburban
+025,70140,Spring Lake Heights borough,urban
+025,73020,Tinton Falls borough,suburban
+025,74540,Union Beach borough,suburban
+025,74900,Upper Freehold township,rural
+025,76460,Wall township,suburban
+025,79310,West Long Branch borough,suburban
+027,06610,Boonton town,urban
+027,06640,Boonton township,suburban
+027,09040,Butler borough,urban
+027,12100,Chatham borough,urban
+027,12130,Chatham township,suburban
+027,12580,Chester borough,suburban
+027,12610,Chester township,suburban
+027,17650,Denville township,suburban
+027,18070,Dover town,urban
+027,19210,East Hanover township,suburban
+027,23910,Florham Park borough,suburban
+027,29550,Hanover township,suburban
+027,29700,Harding township,rural
+027,34980,Jefferson township,suburban
+027,37110,Kinnelon borough,suburban
+027,40290,Lincoln Park borough,suburban
+027,41362,Long Hill township,suburban
+027,42510,Madison borough,urban
+027,45330,Mendham borough,suburban
+027,45360,Mendham township,suburban
+027,46860,Mine Hill township,suburban
+027,47670,Montville township,suburban
+027,48090,Morris township,suburban
+027,48210,Morris Plains borough,suburban
+027,48300,Morristown town,urban
+027,48480,Mountain Lakes borough,suburban
+027,48690,Mount Arlington borough,suburban
+027,49080,Mount Olive township,suburban
+027,50130,Netcong borough,urban
+027,56460,Parsippany-Troy Hills township,suburban
+027,58110,Pequannock township,suburban
+027,61890,Randolph township,suburban
+027,63300,Riverdale borough,suburban
+027,64050,Rockaway borough,suburban
+027,64080,Rockaway township,suburban
+027,64980,Roxbury township,suburban
+027,75890,Victory Gardens borough,urban
+027,77240,Washington township,suburban
+027,80390,Wharton borough,urban
+029,03050,Barnegat township,suburban
+029,03130,Barnegat Light borough,suburban
+029,03520,Bay Head borough,suburban
+029,03940,Beach Haven borough,suburban
+029,04180,Beachwood borough,urban
+029,05305,Berkeley township,suburban
+029,07420,Brick township,suburban
+029,18670,Eagleswood township,rural
+029,30390,Harvey Cedars borough,suburban
+029,34530,Island Heights borough,suburban
+029,34680,Jackson township,suburban
+029,37380,Lacey township,suburban
+029,37770,Lakehurst borough,suburban
+029,38550,Lakewood township,urban
+029,39390,Lavallette borough,suburban
+029,40560,Little Egg Harbor township,suburban
+029,41250,Long Beach township,suburban
+029,43140,Manchester township,suburban
+029,43380,Mantoloking borough,suburban
+029,54300,Ocean township,suburban
+029,54450,Ocean Gate borough,urban
+029,58590,Pine Beach borough,urban
+029,59790,Plumsted township,rural
+029,59880,Point Pleasant borough,urban
+029,59910,Point Pleasant Beach borough,urban
+029,66450,Seaside Heights borough,urban
+029,66480,Seaside Park borough,suburban
+029,67110,Ship Bottom borough,suburban
+029,69510,South Toms River borough,urban
+029,70320,Stafford township,suburban
+029,71640,Surf City borough,suburban
+029,73125,Toms River township,suburban
+029,74210,Tuckerton borough,suburban
+031,06340,Bloomingdale borough,suburban
+031,13690,Clifton city,urban
+031,29070,Haledon borough,urban
+031,30570,Hawthorne borough,urban
+031,40620,Little Falls township,urban
+031,53040,North Haledon borough,suburban
+031,56550,Passaic city,urban
+031,57000,Paterson city,urban
+031,60090,Pompton Lakes borough,urban
+031,61170,Prospect Park borough,urban
+031,63150,Ringwood borough,suburban
+031,73140,Totowa borough,suburban
+031,76730,Wanaque borough,suburban
+031,77840,Wayne township,suburban
+031,79460,West Milford township,suburban
+031,82423,Woodland Park borough,urban
+033,00880,Alloway township,rural
+033,10610,Carneys Point township,suburban
+033,21240,Elmer borough,suburban
+033,21330,Elsinboro township,rural
+033,41640,Lower Alloways Creek township,rural
+033,43200,Mannington township,rural
+033,54810,Oldmans township,rural
+033,57750,Penns Grove borough,urban
+033,57870,Pennsville township,suburban
+033,58530,Pilesgrove township,rural
+033,59130,Pittsgrove township,rural
+033,61470,Quinton township,rural
+033,65490,Salem city,suburban
+033,75110,Upper Pittsgrove township,rural
+033,82720,Woodstown borough,suburban
+035,04450,Bedminster township,suburban
+035,05560,Bernards township,suburban
+035,05590,Bernardsville borough,suburban
+035,06790,Bound Brook borough,urban
+035,07180,Branchburg township,suburban
+035,07720,Bridgewater township,suburban
+035,22890,Far Hills borough,rural
+035,24900,Franklin township,suburban
+035,27510,Green Brook township,suburban
+035,31890,Hillsborough township,suburban
+035,43620,Manville borough,urban
+035,46590,Millstone borough,suburban
+035,47580,Montgomery township,suburban
+035,53280,North Plainfield borough,urban
+035,57300,Peapack and Gladstone borough,suburban
+035,61980,Raritan borough,urban
+035,64320,Rocky Hill borough,suburban
+035,68460,Somerville borough,urban
+035,68730,South Bound Brook borough,urban
+035,76940,Warren township,suburban
+035,77600,Watchung borough,suburban
+037,01330,Andover borough,suburban
+037,01360,Andover township,suburban
+037,07300,Branchville borough,suburban
+037,09160,Byram township,suburban
+037,24810,Frankford township,rural
+037,24930,Franklin borough,suburban
+037,25140,Fredon township,rural
+037,27420,Green township,rural
+037,29220,Hamburg borough,suburban
+037,29490,Hampton township,rural
+037,29850,Hardyston township,suburban
+037,32910,Hopatcong borough,suburban
+037,37440,Lafayette township,rural
+037,47430,Montague township,rural
+037,51930,Newton town,suburban
+037,54660,Ogdensburg borough,suburban
+037,65700,Sandyston township,rural
+037,69690,Sparta township,suburban
+037,70380,Stanhope borough,suburban
+037,70890,Stillwater township,rural
+037,71670,Sussex borough,urban
+037,75740,Vernon township,suburban
+037,76640,Walpack township,rural
+037,76790,Wantage township,rural
+039,05320,Berkeley Heights township,suburban
+039,13150,Clark township,urban
+039,15640,Cranford township,urban
+039,21000,Elizabeth city,urban
+039,22860,Fanwood borough,urban
+039,25800,Garwood borough,urban
+039,31980,Hillside township,urban
+039,36690,Kenilworth borough,urban
+039,40350,Linden city,urban
+039,48510,Mountainside borough,suburban
+039,51810,New Providence borough,urban
+039,59190,Plainfield city,urban
+039,61530,Rahway city,urban
+039,64620,Roselle borough,urban
+039,64650,Roselle Park borough,urban
+039,66060,Scotch Plains township,suburban
+039,70020,Springfield township,urban
+039,71430,Summit city,urban
+039,74480,Union township,urban
+039,79040,Westfield town,urban
+039,81650,Winfield township,urban
+041,00670,Allamuchy township,suburban
+041,01030,Alpha borough,suburban
+041,04990,Belvidere town,suburban
+041,06160,Blairstown township,rural
+041,24960,Franklin township,rural
+041,25320,Frelinghuysen township,rural
+041,28260,Greenwich township,suburban
+041,28710,Hackettstown town,suburban
+041,29820,Hardwick township,rural
+041,30090,Harmony township,rural
+041,33060,Hope township,rural
+041,33930,Independence township,suburban
+041,37320,Knowlton township,rural
+041,40110,Liberty township,rural
+041,41490,Lopatcong township,suburban
+041,43320,Mansfield township,suburban
+041,55530,Oxford township,suburban
+041,58350,Phillipsburg town,urban
+041,59820,Pohatcong township,suburban
+041,77270,Washington borough,urban
+041,77300,Washington township,suburban
+041,80570,White township,rural

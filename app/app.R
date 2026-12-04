@@ -48,8 +48,10 @@ server <- function(input, output) {
         subtitle = "One Dot is one NJ Highschool",
         x = "Budget per Student in 2025 (Dollars)",
         y = "Mean Test Score in 2025", 
-        caption = "Sources: nj.gov Department of Education for 2025 budget per student and for 2025 test scores"
-      ) +
+        caption = "Sources: nj.gov Department of Education for 2025 budget per student and for 2025 test scores\n
+        For all test scores, the number was found by adding together three numbers: For math, science, and english,\n
+        the mean was subtracted from the score for each school and divided by the standard deviation"      
+        ) +
       theme_minimal()
   })
 
@@ -62,7 +64,9 @@ server <- function(input, output) {
         subtitle = "One Dot is one NJ Highschool",
         x = "Number of Students for each Teacher",
         y = "Mean Test Score in 2025", 
-        caption = "Sources: nj.gov Department of Education for 2025 student to teacher ratio and for test scores"
+        caption = "Sources: nj.gov Department of Education for 2025 student to teacher ratio and for test scores\n
+        For all test scores, the number was found by adding together three numbers: For math, science, and english,\n
+        the mean was subtracted from the score for each school and divided by the standard deviation"
       ) +
       theme_minimal()
   })
