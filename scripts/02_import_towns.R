@@ -32,9 +32,9 @@ population_density <- population_density |>
 
 population_density <- population_density |> 
   mutate(city_type = case_when(
-    household_density_2025<106 ~ "rural",
-    household_density_2025>1314 ~ "urban",
-    .default = "suburban"
+    household_density_2025<106 ~ "Rural",
+    household_density_2025>1314 ~ "Urban",
+    .default = "Suburban"
   ))
 
 #Select only the columns that we find important

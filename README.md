@@ -8,31 +8,39 @@ whether to increase the amount of teachers, or to increase the amount
 of budget the school has.
 
 ## Where did the data come from?
-Raw test scores were collected from nj.gov's School Year Assesment
+Raw NJSLA test scores were collected from nj.gov's School Year Assesment
 Reports: https://www.nj.gov/education/assessment/results/reports/
-2425/index.shtml.
+2425/index.shtml. Select the links Grade 9 under English, Algebra II
+under Mathematics, and Grade 11 under Science. The NJSLA is a statewide
+test that measures how well students are meeting the New Jersey Student
+Learning Standards.
 
 Cost Per Pupil was collected from nj.gov's User_Friendly 
 Budget page under the Department of Education: https://www.nj.gov/
-education/budget/ufb/2526/
+education/budget/ufb/2526/. Click Advertised Per Pupil Cost Calculations.
 
 Student to faculty ratios were found on nj.gov's school performance reports page under
-the Department of Education: https://www.nj.gov/education/spr/download/
+the Department of Education: https://www.nj.gov/education/spr/download/. Select School
+under the 2024-2025 Performance Reports Database - Excel description. Go to the tab
+StudentToStaffRatios. These are full time teachers, so our results could exclude
+substitutes, part time teachers, or teaching aids.
 
 Median Household income was found in the US Census Bureau Website under table 
 B19013, Median household income over the past 12 months:
 https://data.census.gov/table?q=B19013&g=040XX00US34,34$0600000
-This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+Click the button to download the table.
 
 Population Density was found from the department of labor website:
 https://www.nj.gov/labor/labormarketinformation/assets/PDFs/dmograph/est/mcd/density.xlsx
+Pasting the link itself will download the data.
 
 The school to town lookup table is from the NJDOE CDS data:
-https://www.nj.gov/education/sleds/keydocs/
+https://www.nj.gov/education/sleds/keydocs/ Click the link titled
+County District School (CDS) list (Excel). The data is under CDS codes.
 
 The municipality code lookup table is found from the NJOIT open data
 center: https://data.nj.gov/Reference-Data/Municipalities-of-New-Jersey
-/k9xb-zgh4/about_data
+/k9xb-zgh4/about_data. Click export and download the csv file. 
 
 This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
 This product uses NJ State Data but is not endorsement, recommended, or favored by the State of
@@ -64,7 +72,7 @@ output/: made by the scripts.
 app/: the data and scripts needed to create the dashboard
 
 ## Who made it, and when was it last updated?
-Ryan Zimmerman, 11/30/2026
+Ryan Zimmerman, 12/04/2026
 
 ## Manually Curating Data for R scripts
 __clean_test_scores for Algebra 2, 9th grade English,__
@@ -99,10 +107,6 @@ Delete the first line in the sheet as it is an explanation line.
 Delete the last 2 rows which are statewide data. Delete the column
 of choice school because it is not needed. Also switched names to snakecase.
 
-*Note: For student to teacher ratios and the town school lookup table, 
-the original sheet contained too much data to fit into an excel sheet, 
-so the raw data in the files is only the sheet that pertains to what we used.
-
 __clean_median_income __
 Created by getting rid of the first row which were only labels, then
 deleting the last column because the margin of error was not needed. 
@@ -119,10 +123,25 @@ so that was deleted.
 Then again, we change the column names to snake case,
 tweaking them slightly to be more descriptive.
 
+__clean_school_town_lookup__
+Delete first row of the sheet which is just instructions and 
+explanations, along with 2 statewide rows at the bottom.
 
+Change to snake case and add better names.
+
+Delete columns not needed.
+
+__clean_municipality_code_lookup__
+Change to snake case and add better names.
+
+Delete columns not needed.
+
+*Note: For student to teacher ratios and the town school lookup table, 
+the original sheet contained too much data to fit into an excel sheet, 
+so the raw data in the files is only the sheet that pertains to what we used.
 
 #Mistakes in the data and Assumptions
-__Mistakes in the Data_
+__Mistakes in the Data__
 We removed some mistakes from the data. Specifically, we removed 8 schools
 from the data in the merge schools script. Two had very high budget per student values
 and 6 had very high students per teacher values. 

@@ -107,11 +107,11 @@ town_lookup <- town_to_school_lookup |>
 #Also, because some cities have the same district, we can remove
 #duplicates of the same district.
 town_lookup <- town_lookup |> 
-  select("county_code.x", "county_name.x", "district_code", "district_name", 
+  select("county_code.x", "county_name.y", "district_code", "district_name", 
          "city_type", "estimated_median_income") |> 
   rename(
     county_code = county_code.x,
-    county_name = county_name.x
+    county_name = county_name.y
   ) |> 
   distinct(district_code, .keep_all = TRUE)
 
@@ -134,12 +134,20 @@ school_data |>
 finished_data <- school_data |> 
   left_join(town_lookup, by = "district_code")
 
+#We need to make median income a number instead of a string.
+#To do this, we need to set 250000+ to 250000 and then covert
+#to the double.
+finished_data <- finished_data |> 
+  mutate(median_income = 
+    as.double(if_else(estimated_median_income =="250,000+", "250000", estimated_median_income))         
+  )
+
 #Last thing to do is select only columns that we are
 #interest in and rename to better names.
 finished_data <- finished_data |> 
-  select("school_name.x", "Math", "English", "Science", "All (Adjusted to be on the same scale", 
+  select("school_name.x", "Math", "English", "Science", "All (Adjusted to be on the same scale)", 
          "budget_per_pupil", "students_per_teacher", "county_name", "city_type", 
-         "estimated_median_income") |> 
+         "median_income") |> 
   rename(
     school_name = school_name.x
   )
